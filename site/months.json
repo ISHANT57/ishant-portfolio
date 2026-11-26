@@ -1,0 +1,293 @@
+{
+ "from": "2026-01-01",
+ "to": "2026-11-26",
+ "fetchedAt": "2026-11-26T13:46:08.004Z",
+ "scope": "GitHub-attributed public commit contributions per repository and month",
+ "months": [
+  {
+   "month": "2026-01",
+   "top": [
+    {
+     "repo": "Machine-Learning-",
+     "owner": "ISHANT57",
+     "commits": 29
+    },
+    {
+     "repo": "ISHANT57",
+     "owner": "ISHANT57",
+     "commits": 7
+    }
+   ]
+  },
+  {
+   "month": "2026-02",
+   "top": [
+    {
+     "repo": "AOOPS-Practicals",
+     "owner": "ISHANT57",
+     "commits": 11
+    }
+   ]
+  },
+  {
+   "month": "2026-03",
+   "top": [
+    {
+     "repo": "Zara-Ide",
+     "owner": "ISHANT57",
+     "commits": 35
+    },
+    {
+     "repo": "ZARA-Interpreter-Engine",
+     "owner": "ISHANT57",
+     "commits": 35
+    },
+    {
+     "repo": "LEETCODE-TRACKER",
+     "owner": "ISHANT57",
+     "commits": 4
+    },
+    {
+     "repo": "AOOPS-Practicals",
+     "owner": "ISHANT57",
+     "commits": 2
+    },
+    {
+     "repo": "SEIR_Projects",
+     "owner": "ISHANT57",
+     "commits": 1
+    }
+   ]
+  },
+  {
+   "month": "2026-04",
+   "top": [
+    {
+     "repo": "NeetCodeSubmissions",
+     "owner": "ISHANT57",
+     "commits": 32
+    },
+    {
+     "repo": "ZARA-Interpreter-Engine",
+     "owner": "ISHANT57",
+     "commits": 21
+    },
+    {
+     "repo": "ISHANT57",
+     "owner": "ISHANT57",
+     "commits": 4
+    },
+    {
+     "repo": "Zara-Ide",
+     "owner": "ISHANT57",
+     "commits": 4
+    },
+    {
+     "repo": "Machine-Learning-",
+     "owner": "ISHANT57",
+     "commits": 2
+    }
+   ]
+  },
+  {
+   "month": "2026-05",
+   "top": [
+    {
+     "repo": "Resume-Analyzer",
+     "owner": "ISHANT57",
+     "commits": 6
+    },
+    {
+     "repo": "Gitabot_NYD_2026",
+     "owner": "ISHANT57",
+     "commits": 4
+    },
+    {
+     "repo": "Portfolio",
+     "owner": "ISHANT57",
+     "commits": 2
+    },
+    {
+     "repo": "Zara-Interpreter-IDE",
+     "owner": "ISHANT57",
+     "commits": 2
+    },
+    {
+     "repo": "ISHANT57",
+     "owner": "ISHANT57",
+     "commits": 1
+    }
+   ]
+  },
+  {
+   "month": "2026-06",
+   "top": [
+    {
+     "repo": "CareNexus",
+     "owner": "ISHANT57",
+     "commits": 113
+    },
+    {
+     "repo": "Portfolio",
+     "owner": "ISHANT57",
+     "commits": 3
+    },
+    {
+     "repo": "Goqii2",
+     "owner": "ISHANT57",
+     "commits": 2
+    },
+    {
+     "repo": "ISHANT57",
+     "owner": "ISHANT57",
+     "commits": 1
+    }
+   ]
+  },
+  {
+   "month": "2026-07",
+   "top": [
+    {
+     "repo": "CampusBrain",
+     "owner": "ISHANT57",
+     "commits": 96
+    },
+    {
+     "repo": "Goqii-Transcriber-",
+     "owner": "ISHANT57",
+     "commits": 50
+    },
+    {
+     "repo": "gooqi-medical-transcriber",
+     "owner": "Janu-Chaudhary",
+     "commits": 38
+    },
+    {
+     "repo": "LEETCODE-TRACKER",
+     "owner": "ISHANT57",
+     "commits": 27
+    },
+    {
+     "repo": "Portfolio",
+     "owner": "ISHANT57",
+     "commits": 24
+    }
+   ]
+  },
+  {
+   "month": "2026-08",
+   "top": [
+    {
+     "repo": "ISHANT57",
+     "owner": "ISHANT57",
+     "commits": 31
+    },
+    {
+     "repo": "CampusBrain",
+     "owner": "ISHANT57",
+     "commits": 19
+    },
+    {
+     "repo": "Goqii-Transcriber-",
+     "owner": "ISHANT57",
+     "commits": 11
+    },
+    {
+     "repo": "CampusAgent",
+     "owner": "ISHANT57",
+     "commits": 9
+    },
+    {
+     "repo": "LEETCODE-TRACKER",
+     "owner": "ISHANT57",
+     "commits": 2
+    }
+   ]
+  },
+  {
+   "month": "2026-09",
+   "top": [
+    {
+     "repo": "kubernetes-workload-analyzer",
+     "owner": "ISHANT57",
+     "commits": 44
+    },
+    {
+     "repo": "ISHANT57",
+     "owner": "ISHANT57",
+     "commits": 30
+    },
+    {
+     "repo": "shipyard",
+     "owner": "ISHANT57",
+     "commits": 19
+    },
+    {
+     "repo": "NeetCodeSubmissions",
+     "owner": "ISHANT57",
+     "commits": 2
+    }
+   ]
+  },
+  {
+   "month": "2026-10",
+   "top": [
+    {
+     "repo": "NeetCodeSubmissions",
+     "owner": "ISHANT57",
+     "commits": 87
+    },
+    {
+     "repo": "alarsio-web",
+     "owner": "alarsio-labs",
+     "commits": 71
+    },
+    {
+     "repo": "ISHANT57",
+     "owner": "ISHANT57",
+     "commits": 31
+    },
+    {
+     "repo": "canteen-api",
+     "owner": "ISHANT57",
+     "commits": 29
+    },
+    {
+     "repo": "p21",
+     "owner": "ISHANT57",
+     "commits": 12
+    }
+   ]
+  },
+  {
+   "month": "2026-11",
+   "top": [
+    {
+     "repo": "p21",
+     "owner": "ISHANT57",
+     "commits": 84
+    },
+    {
+     "repo": "NeetCodeSubmissions",
+     "owner": "ISHANT57",
+     "commits": 40
+    },
+    {
+     "repo": "alarsio-web",
+     "owner": "alarsio-labs",
+     "commits": 37
+    },
+    {
+     "repo": "ISHANT57",
+     "owner": "ISHANT57",
+     "commits": 29
+    },
+    {
+     "repo": "learning-projects",
+     "owner": "ISHANT57",
+     "commits": 14
+    }
+   ]
+  }
+ ]
+}

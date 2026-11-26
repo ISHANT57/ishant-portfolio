@@ -1,0 +1,1060 @@
+{
+ "owner": "ISHANT57",
+ "fetchedAt": "2026-11-26T13:46:08.004Z",
+ "about": {
+  "repo": "ISHANT57",
+  "lines": [
+   "# Ishant Bhoyar",
+   "",
+   "CS undergrad building scalable full-stack systems and AI-powered applications — autonomous agents, hybrid RAG platforms, and real-time clinical tools. Next.js, Python & production LLM systems.",
+   "",
+   "Lucknow, India · Sitare University '27 · open to work",
+   "",
+   "[GitHub](https://github.com/ISHANT57)",
+   "[LinkedIn](https://www.linkedin.com/in/ishant-bhoyar-555413214/)",
+   "[LeetCode](https://leetcode.com/u/Ishant_57/)",
+   "[Instagram](https://instagram.com/ishant_bhoyar)"
+  ]
+ },
+ "projects": [
+  {
+   "repo": "alarsio",
+   "url": "https://www.alarsio.com",
+   "description": "Offline-first construction operations platform for small Indian contractors.",
+   "tag": "Construction ops · Next.js",
+   "stars": 2,
+   "language": "TypeScript",
+   "pushed": "2026-11-20",
+   "forks": 0,
+   "watchers": 0,
+   "issues": 25,
+   "license": null,
+   "created": "2026-10-02",
+   "branch": "main",
+   "commits": 552,
+   "files": 638,
+   "counts": {},
+   "github": "https://github.com/alarsio-labs/alarsio-web",
+   "stack": [
+    "Next.js",
+    "React Native",
+    "Supabase",
+    "PostgreSQL",
+    "TypeScript",
+    "SQLite"
+   ],
+   "images": [
+    {
+     "file": "shots/alarsio.webp",
+     "source": "shots/alarsio.webp",
+     "alt": "Alarsio screenshot 1",
+     "xray": false
+    }
+   ],
+   "lines": [
+    "# Alarsio",
+    "",
+    "\u0001IMG0\u0001",
+    "",
+    "### Offline-first construction operations platform for small Indian contractors.",
+    "",
+    "Offline-first construction operations platform: supervisors record",
+    "attendance, reports and materials on an Android app without signal; owners",
+    "approve days and run wages on the web.",
+    "",
+    "Built with Next.js · React Native · Supabase · PostgreSQL · TypeScript · SQLite",
+    "",
+    "[Visit](https://www.alarsio.com)",
+    "[Source](https://github.com/alarsio-labs/alarsio-web)"
+   ]
+  },
+  {
+   "repo": "ai-powered-qanda-for-sacred-texts",
+   "url": "https://gitabot-hl2n.onrender.com/",
+   "description": "AI Q&A system over sacred texts using semantic search and RAG.",
+   "tag": "RAG · Python",
+   "stars": 1,
+   "language": "Python",
+   "pushed": "2026-07-02",
+   "forks": 1,
+   "watchers": 0,
+   "issues": 0,
+   "license": null,
+   "created": "2025-09-30",
+   "branch": "main",
+   "commits": 21,
+   "files": 68,
+   "counts": {},
+   "github": "https://github.com/ISHANT57/Gitabot_NYD_2026",
+   "stack": [
+    "Python",
+    "RAG Pipeline",
+    "Mistral",
+    "Qdrant",
+    "Flask",
+    "NLP",
+    "Pandas",
+    "NumPy"
+   ],
+   "images": [
+    {
+     "file": "shots/dharmabot.webp",
+     "source": "shots/dharmabot.webp",
+     "alt": "AI-Powered Q&A for Sacred Texts screenshot 1",
+     "xray": false
+    }
+   ],
+   "lines": [
+    "# AI-Powered Q&A for Sacred Texts",
+    "",
+    "\u0001IMG0\u0001",
+    "",
+    "### AI Q&A system over sacred texts using semantic search and RAG.",
+    "",
+    "AI Q&A system handling multiple concurrent queries using semantic search and",
+    "RAG. Engineered a high-dimensional search pipeline with Mistral embeddings",
+    "and Qdrant vector database for high relevance.",
+    "",
+    "Built with Python · RAG Pipeline · Mistral · Qdrant · Flask · NLP · Pandas · NumPy",
+    "",
+    "[Visit](https://gitabot-hl2n.onrender.com/)",
+    "[Source](https://github.com/ISHANT57/Gitabot_NYD_2026)"
+   ]
+  },
+  {
+   "repo": "goqii-transcriber",
+   "url": "https://goqii-transcriber-web.vercel.app/",
+   "description": "Real-time clinical consultation transcription for healthcare professionals.",
+   "tag": "Health tech · TypeScript",
+   "stars": 0,
+   "language": "TypeScript",
+   "pushed": "2026-08-10",
+   "forks": 0,
+   "watchers": 0,
+   "issues": 0,
+   "license": null,
+   "created": "2026-07-02",
+   "branch": "main",
+   "commits": 64,
+   "files": 357,
+   "counts": {},
+   "github": "https://github.com/ISHANT57/Goqii-Transcriber-",
+   "stack": [
+    "TypeScript",
+    "React",
+    "Node.js",
+    "Audio Processing",
+    "AI/NLP",
+    "Healthcare"
+   ],
+   "images": [
+    {
+     "file": "shots/goqii-transcriber.webp",
+     "source": "shots/goqii-transcriber.webp",
+     "alt": "Goqii Transcriber screenshot 1",
+     "xray": false
+    }
+   ],
+   "lines": [
+    "# Goqii Transcriber",
+    "",
+    "\u0001IMG0\u0001",
+    "",
+    "### Real-time clinical consultation transcription for healthcare professionals.",
+    "",
+    "Clinical consultation transcription and analysis platform. Real-time audio",
+    "transcription, SOAP note generation, medication logging, and ambient",
+    "clinical intelligence for healthcare professionals.",
+    "",
+    "Built with TypeScript · React · Node.js · Audio Processing · AI/NLP · Healthcare",
+    "",
+    "[Visit](https://goqii-transcriber-web.vercel.app/)",
+    "[Source](https://github.com/ISHANT57/Goqii-Transcriber-)"
+   ]
+  },
+  {
+   "repo": "campusbrain",
+   "url": "https://campus-brain-inky.vercel.app/sitare",
+   "description": "Educational RAG platform that answers questions about a college campus.",
+   "tag": "RAG · React",
+   "stars": 0,
+   "language": "Python",
+   "pushed": "2026-10-30",
+   "forks": 0,
+   "watchers": 0,
+   "issues": 0,
+   "license": null,
+   "created": "2026-07-21",
+   "branch": "main",
+   "commits": 115,
+   "files": 230,
+   "counts": {},
+   "github": "https://github.com/ISHANT57/CampusBrain",
+   "stack": [
+    "React",
+    "Node.js",
+    "RAG Pipeline",
+    "LLM",
+    "Tailwind CSS",
+    "NLP"
+   ],
+   "images": [
+    {
+     "file": "shots/campus-brain.webp",
+     "source": "shots/campus-brain.webp",
+     "alt": "CampusBrain screenshot 1",
+     "xray": false
+    }
+   ],
+   "lines": [
+    "# CampusBrain",
+    "",
+    "\u0001IMG0\u0001",
+    "",
+    "### Educational RAG platform that answers questions about a college campus.",
+    "",
+    "Educational RAG platform providing instant answers to questions about",
+    "college campuses, scholarships, and academic programs. Grounded in",
+    "university documents with source citations.",
+    "",
+    "Built with React · Node.js · RAG Pipeline · LLM · Tailwind CSS · NLP",
+    "",
+    "[Visit](https://campus-brain-inky.vercel.app/sitare)",
+    "[Source](https://github.com/ISHANT57/CampusBrain)"
+   ]
+  },
+  {
+   "repo": "carenexus",
+   "url": "https://carenexusweb-q5ijcqplh-ishant57s-projects.vercel.app/",
+   "description": "Multi-tenant healthcare platform for hospitals, clinics and patient care.",
+   "tag": "Health tech · React",
+   "stars": 0,
+   "language": "TypeScript",
+   "pushed": "2026-07-24",
+   "forks": 0,
+   "watchers": 0,
+   "issues": 0,
+   "license": null,
+   "created": "2026-06-08",
+   "branch": "main",
+   "commits": 136,
+   "files": 520,
+   "counts": {},
+   "github": "https://github.com/ISHANT57/CareNexus",
+   "stack": [
+    "React",
+    "Node.js",
+    "PostgreSQL",
+    "Dashboard",
+    "Healthcare",
+    "Multi-tenant"
+   ],
+   "images": [
+    {
+     "file": "shots/carenexus.webp",
+     "source": "shots/carenexus.webp",
+     "alt": "CareNexus screenshot 1",
+     "xray": false
+    }
+   ],
+   "lines": [
+    "# CareNexus",
+    "",
+    "\u0001IMG0\u0001",
+    "",
+    "### Multi-tenant healthcare platform for hospitals, clinics and patient care.",
+    "",
+    "Comprehensive healthcare platform for managing hospitals, clinics, and",
+    "patient care. Features multi-tenant support, appointment scheduling, patient",
+    "tracking, doctor/staff management, and analytics dashboards for healthcare",
+    "providers.",
+    "",
+    "Built with React · Node.js · PostgreSQL · Dashboard · Healthcare · Multi-tenant",
+    "",
+    "[Visit](https://carenexusweb-q5ijcqplh-ishant57s-projects.vercel.app/)",
+    "[Source](https://github.com/ISHANT57/CareNexus)"
+   ]
+  },
+  {
+   "repo": "campusagent",
+   "url": "https://campus-agent-six.vercel.app/",
+   "description": "Q&A agent for campus information retrieval with cited sources.",
+   "tag": "RAG · Python",
+   "stars": 0,
+   "language": "Python",
+   "pushed": "2026-08-12",
+   "forks": 0,
+   "watchers": 0,
+   "issues": 16,
+   "license": null,
+   "created": "2026-07-23",
+   "branch": "main",
+   "commits": 33,
+   "files": 149,
+   "counts": {},
+   "github": "https://github.com/ISHANT57/CampusAgent",
+   "stack": [
+    "Python",
+    "RAG",
+    "LLM",
+    "Semantic Search",
+    "Flask",
+    "Vector DB"
+   ],
+   "images": [
+    {
+     "file": "shots/campus-agent.webp",
+     "source": "shots/campus-agent.webp",
+     "alt": "CampusAgent screenshot 1",
+     "xray": false
+    }
+   ],
+   "lines": [
+    "# CampusAgent",
+    "",
+    "\u0001IMG0\u0001",
+    "",
+    "### Q&A agent for campus information retrieval with cited sources.",
+    "",
+    "Intelligent Q&A agent for campus information retrieval using RAG and",
+    "semantic search. Answers student queries about admissions, academics, campus",
+    "life, and more with cited sources.",
+    "",
+    "Built with Python · RAG · LLM · Semantic Search · Flask · Vector DB",
+    "",
+    "[Visit](https://campus-agent-six.vercel.app/)",
+    "[Source](https://github.com/ISHANT57/CampusAgent)"
+   ]
+  },
+  {
+   "repo": "contest-arena",
+   "url": null,
+   "description": "Self-hosted Codeforces-style programming contest platform.",
+   "tag": "Judge engine · Python",
+   "stars": null,
+   "language": "Python",
+   "pushed": null,
+   "forks": null,
+   "watchers": null,
+   "issues": null,
+   "license": null,
+   "created": null,
+   "branch": "main",
+   "commits": null,
+   "files": null,
+   "counts": {},
+   "github": null,
+   "stack": [
+    "Python",
+    "Java",
+    "JavaScript",
+    "HTML/CSS",
+    "Judge Engine"
+   ],
+   "images": [
+    {
+     "file": "shots/contest-arena.webp",
+     "source": "shots/contest-arena.webp",
+     "alt": "Contest Arena screenshot 1",
+     "xray": false
+    }
+   ],
+   "lines": [
+    "# Contest Arena",
+    "",
+    "\u0001IMG0\u0001",
+    "",
+    "### Self-hosted Codeforces-style programming contest platform.",
+    "",
+    "Self-hosted Codeforces-style contest platform: write Java or Python in the",
+    "browser, submit against hidden tests, and follow a live leaderboard and host",
+    "dashboard.",
+    "",
+    "Built with Python · Java · JavaScript · HTML/CSS · Judge Engine",
+    ""
+   ]
+  },
+  {
+   "repo": "cps-mock-exam",
+   "url": null,
+   "description": "Practice exams for Git, Docker, CI and database migrations.",
+   "tag": "Practice labs · Python",
+   "stars": null,
+   "language": "Python",
+   "pushed": null,
+   "forks": null,
+   "watchers": null,
+   "issues": null,
+   "license": null,
+   "created": null,
+   "branch": "main",
+   "commits": null,
+   "files": null,
+   "counts": {},
+   "github": null,
+   "stack": [
+    "Python",
+    "JavaScript",
+    "Git",
+    "Docker",
+    "PostgreSQL"
+   ],
+   "images": [
+    {
+     "file": "shots/cps-mock-exam.webp",
+     "source": "shots/cps-mock-exam.webp",
+     "alt": "CPS Mock Exam screenshot 1",
+     "xray": false
+    }
+   ],
+   "lines": [
+    "# CPS Mock Exam",
+    "",
+    "\u0001IMG0\u0001",
+    "",
+    "### Practice exams for Git, Docker, CI and database migrations.",
+    "",
+    "Practice exams for Git, Docker, CI and database migrations: 541 questions",
+    "and 72 hands-on labs graded on real commands, plus timed exams and a live",
+    "study-room leaderboard.",
+    "",
+    "Built with Python · JavaScript · Git · Docker · PostgreSQL",
+    ""
+   ]
+  },
+  {
+   "repo": "github-profile-tracker",
+   "url": "https://sitare-github-tracker.onrender.com",
+   "description": "Dashboard visualising GitHub profile stats and activity.",
+   "tag": "Analytics · React",
+   "stars": 0,
+   "language": "TypeScript",
+   "pushed": "2026-05-03",
+   "forks": 0,
+   "watchers": 0,
+   "issues": 0,
+   "license": null,
+   "created": "2026-05-03",
+   "branch": "main",
+   "commits": 1,
+   "files": 242,
+   "counts": {},
+   "github": "https://github.com/ISHANT57/Git-Tracker-",
+   "stack": [
+    "React",
+    "TypeScript",
+    "GitHub API",
+    "Chart.js",
+    "Tailwind CSS"
+   ],
+   "images": [
+    {
+     "file": "shots/git-tracker.webp",
+     "source": "shots/git-tracker.webp",
+     "alt": "GitHub Profile Tracker screenshot 1",
+     "xray": false
+    }
+   ],
+   "lines": [
+    "# GitHub Profile Tracker",
+    "",
+    "\u0001IMG0\u0001",
+    "",
+    "### Dashboard visualising GitHub profile stats and activity.",
+    "",
+    "Developer analytics dashboard visualising GitHub profile stats —",
+    "repositories, contributions, top languages, and activity trends — powered by",
+    "the GitHub REST API.",
+    "",
+    "Built with React · TypeScript · GitHub API · Chart.js · Tailwind CSS",
+    "",
+    "[Visit](https://sitare-github-tracker.onrender.com)",
+    "[Source](https://github.com/ISHANT57/Git-Tracker-)"
+   ]
+  },
+  {
+   "repo": "ai-resume-analyzer",
+   "url": "https://resume-ai-frontend-8f88.onrender.com",
+   "description": "Scores resumes against job descriptions and highlights skill gaps.",
+   "tag": "NLP · TypeScript",
+   "stars": 0,
+   "language": "TypeScript",
+   "pushed": "2026-05-02",
+   "forks": 0,
+   "watchers": 0,
+   "issues": 0,
+   "license": null,
+   "created": "2026-05-02",
+   "branch": "main",
+   "commits": 6,
+   "files": 250,
+   "counts": {},
+   "github": "https://github.com/ISHANT57/Resume-Analyzer",
+   "stack": [
+    "TypeScript",
+    "React",
+    "Node.js",
+    "AI/NLP",
+    "Tailwind CSS"
+   ],
+   "images": [
+    {
+     "file": "shots/resume-analyzer.webp",
+     "source": "shots/resume-analyzer.webp",
+     "alt": "AI Resume Analyzer screenshot 1",
+     "xray": false
+    }
+   ],
+   "lines": [
+    "# AI Resume Analyzer",
+    "",
+    "\u0001IMG0\u0001",
+    "",
+    "### Scores resumes against job descriptions and highlights skill gaps.",
+    "",
+    "AI-powered resume analysis platform that scores resumes against job",
+    "descriptions, highlights skill gaps, and gives actionable improvement",
+    "suggestions using NLP.",
+    "",
+    "Built with TypeScript · React · Node.js · AI/NLP · Tailwind CSS",
+    "",
+    "[Visit](https://resume-ai-frontend-8f88.onrender.com)",
+    "[Source](https://github.com/ISHANT57/Resume-Analyzer)"
+   ]
+  },
+  {
+   "repo": "zara-web-ide",
+   "url": "https://zara-interpreter-ide-zbaf.onrender.com/",
+   "description": "Browser-based IDE for the ZARA scripting language.",
+   "tag": "Language tooling · TypeScript",
+   "stars": 0,
+   "language": "TypeScript",
+   "pushed": "2026-05-02",
+   "forks": 0,
+   "watchers": 0,
+   "issues": 0,
+   "license": null,
+   "created": "2026-05-02",
+   "branch": "main",
+   "commits": 2,
+   "files": 3071,
+   "counts": {},
+   "github": "https://github.com/ISHANT57/Zara-Interpreter-IDE",
+   "stack": [
+    "TypeScript",
+    "React",
+    "Code Editor",
+    "ZARA",
+    "Vite"
+   ],
+   "images": [
+    {
+     "file": "shots/zara-ide.webp",
+     "source": "shots/zara-ide.webp",
+     "alt": "ZARA Web IDE screenshot 1",
+     "xray": false
+    }
+   ],
+   "lines": [
+    "# ZARA Web IDE",
+    "",
+    "\u0001IMG0\u0001",
+    "",
+    "### Browser-based IDE for the ZARA scripting language.",
+    "",
+    "Browser-based IDE for the ZARA scripting language with syntax highlighting,",
+    "real-time code execution, and an interactive output console — built in",
+    "TypeScript.",
+    "",
+    "Built with TypeScript · React · Code Editor · ZARA · Vite",
+    "",
+    "[Visit](https://zara-interpreter-ide-zbaf.onrender.com/)",
+    "[Source](https://github.com/ISHANT57/Zara-Interpreter-IDE)"
+   ]
+  },
+  {
+   "repo": "leetcode-student-progress-tracker",
+   "url": "https://leetcode-tracking-system-phi.vercel.app/",
+   "description": "Tracks 100+ students' LeetCode progress with live analytics.",
+   "tag": "Full stack · React",
+   "stars": 2,
+   "language": "TypeScript",
+   "pushed": "2026-08-06",
+   "forks": 2,
+   "watchers": 0,
+   "issues": 0,
+   "license": null,
+   "created": "2025-08-03",
+   "branch": "main",
+   "commits": 96,
+   "files": 199,
+   "counts": {},
+   "github": "https://github.com/ISHANT57/LEETCODE-TRACKER",
+   "stack": [
+    "React.js",
+    "Node.js",
+    "PostgreSQL",
+    "Chart.js",
+    "Tailwind CSS",
+    "GraphQL"
+   ],
+   "images": [
+    {
+     "file": "shots/leetcode-tracker.webp",
+     "source": "shots/leetcode-tracker.webp",
+     "alt": "LeetCode Student Progress Tracker screenshot 1",
+     "xray": false
+    }
+   ],
+   "lines": [
+    "# LeetCode Student Progress Tracker",
+    "",
+    "\u0001IMG0\u0001",
+    "",
+    "### Tracks 100+ students' LeetCode progress with live analytics.",
+    "",
+    "Full-stack web app tracking 100+ students with real-time performance",
+    "analytics, interactive dashboards with heatmaps and charts, powered by",
+    "GraphQL APIs.",
+    "",
+    "Built with React.js · Node.js · PostgreSQL · Chart.js · Tailwind CSS · GraphQL",
+    "",
+    "[Visit](https://leetcode-tracking-system-phi.vercel.app/)",
+    "[Source](https://github.com/ISHANT57/LEETCODE-TRACKER)"
+   ]
+  },
+  {
+   "repo": "aqi-website-analysis-platform",
+   "url": "https://aqi-website-analysis-1.onrender.com/",
+   "description": "Real-time air-quality monitoring with historical trend analysis.",
+   "tag": "Data viz · Python",
+   "stars": 0,
+   "language": "HTML",
+   "pushed": "2025-05-06",
+   "forks": 0,
+   "watchers": 1,
+   "issues": 0,
+   "license": null,
+   "created": "2025-05-06",
+   "branch": "main",
+   "commits": 7,
+   "files": 69,
+   "counts": {},
+   "github": "https://github.com/ISHANT57/AQI-WEBSITE-ANALYSIS",
+   "stack": [
+    "JavaScript",
+    "Flask",
+    "HTML/CSS",
+    "Chart.js",
+    "Python",
+    "Pandas"
+   ],
+   "images": [
+    {
+     "file": "shots/aqi.webp",
+     "source": "shots/aqi.webp",
+     "alt": "AQI Website Analysis Platform screenshot 1",
+     "xray": false
+    }
+   ],
+   "lines": [
+    "# AQI Website Analysis Platform",
+    "",
+    "\u0001IMG0\u0001",
+    "",
+    "### Real-time air-quality monitoring with historical trend analysis.",
+    "",
+    "Real-time AQI monitoring platform with historical trend analysis using",
+    "interactive maps and charts. Enables comparative analysis across cities with",
+    "dynamic health insights.",
+    "",
+    "Built with JavaScript · Flask · HTML/CSS · Chart.js · Python · Pandas",
+    "",
+    "[Visit](https://aqi-website-analysis-1.onrender.com/)",
+    "[Source](https://github.com/ISHANT57/AQI-WEBSITE-ANALYSIS)"
+   ]
+  }
+ ],
+ "palettes": [
+  {
+   "name": "Blackmoney",
+   "description": "Warm paper on near-black",
+   "light": false,
+   "bg": "#0b0b0a",
+   "fg": "#ebe6db",
+   "accent": "#e7c58a",
+   "kinds": {
+    "keyword": "#7fd1a0",
+    "string": "#e6c37a",
+    "number": "#f0885b",
+    "function": "#8fd0ee",
+    "type": "#c9a0e8",
+    "comment": "#7a766a",
+    "text": "#ebe6db",
+    "ident": "#cbe0c9",
+    "member": "#8fd0ee",
+    "punct": "#86837d"
+   },
+   "cursorline": "#11110f",
+   "ansi": [
+    "#0b0b0a",
+    "#7fd1a0",
+    "#e6c37a",
+    "#f0885b",
+    "#8fd0ee",
+    "#c9a0e8",
+    "#e7c58a",
+    "#ebe6db",
+    "#7a766a",
+    "#7fd1a0",
+    "#e6c37a",
+    "#f0885b",
+    "#8fd0ee",
+    "#c9a0e8",
+    "#e7c58a",
+    "#ebe6db"
+   ],
+   "color1": "#7fd1a0"
+  },
+  {
+   "name": "Paper",
+   "description": "Light, ink on cream",
+   "light": true,
+   "bg": "#f6f2e9",
+   "fg": "#1d1c1a",
+   "accent": "#b4532a",
+   "kinds": {
+    "keyword": "#2f6f4f",
+    "string": "#8a5a1a",
+    "number": "#b4532a",
+    "function": "#2c5d8a",
+    "type": "#5a4a8a",
+    "comment": "#8c887c",
+    "text": "#1d1c1a",
+    "ident": "#22352a",
+    "member": "#2c5d8a",
+    "punct": "#7f7c77"
+   },
+   "cursorline": "#ece8e0",
+   "ansi": [
+    "#f6f2e9",
+    "#2f6f4f",
+    "#8a5a1a",
+    "#b4532a",
+    "#2c5d8a",
+    "#5a4a8a",
+    "#b4532a",
+    "#1d1c1a",
+    "#8c887c",
+    "#2f6f4f",
+    "#8a5a1a",
+    "#b4532a",
+    "#2c5d8a",
+    "#5a4a8a",
+    "#b4532a",
+    "#1d1c1a"
+   ],
+   "color1": "#2f6f4f"
+  },
+  {
+   "name": "Sora",
+   "description": "Cool steel and teal",
+   "light": false,
+   "bg": "#0b1015",
+   "fg": "#d9e4ee",
+   "accent": "#4cc9f0",
+   "kinds": {
+    "keyword": "#4cc9f0",
+    "string": "#a9d6e5",
+    "number": "#ffa94d",
+    "function": "#9fb4ff",
+    "type": "#6ee7b7",
+    "comment": "#56687a",
+    "text": "#d9e4ee",
+    "ident": "#afdcef",
+    "member": "#9fb4ff",
+    "punct": "#7c858c"
+   },
+   "cursorline": "#111820",
+   "ansi": [
+    "#0b1015",
+    "#4cc9f0",
+    "#a9d6e5",
+    "#ffa94d",
+    "#9fb4ff",
+    "#6ee7b7",
+    "#4cc9f0",
+    "#d9e4ee",
+    "#56687a",
+    "#4cc9f0",
+    "#a9d6e5",
+    "#ffa94d",
+    "#9fb4ff",
+    "#6ee7b7",
+    "#4cc9f0",
+    "#d9e4ee"
+   ],
+   "color1": "#4cc9f0"
+  },
+  {
+   "name": "Circuit",
+   "description": "Board green, phosphor on black",
+   "light": false,
+   "bg": "#07110c",
+   "fg": "#d3f0dd",
+   "accent": "#3ddc84",
+   "kinds": {
+    "keyword": "#3ddc84",
+    "string": "#ffd166",
+    "number": "#ff8f70",
+    "function": "#59c3f0",
+    "type": "#c792ea",
+    "comment": "#4d6b5a",
+    "text": "#d3f0dd",
+    "ident": "#a6eac2",
+    "member": "#59c3f0",
+    "punct": "#778c7f"
+   },
+   "cursorline": "#0b1a12",
+   "ansi": [
+    "#07110c",
+    "#3ddc84",
+    "#ffd166",
+    "#ff8f70",
+    "#59c3f0",
+    "#c792ea",
+    "#3ddc84",
+    "#d3f0dd",
+    "#4d6b5a",
+    "#3ddc84",
+    "#ffd166",
+    "#ff8f70",
+    "#59c3f0",
+    "#c792ea",
+    "#3ddc84",
+    "#d3f0dd"
+   ],
+   "color1": "#3ddc84"
+  },
+  {
+   "name": "Amber",
+   "description": "Warm amber on ink",
+   "light": false,
+   "bg": "#0e0c08",
+   "fg": "#f1e6cc",
+   "accent": "#f7931a",
+   "kinds": {
+    "keyword": "#f7931a",
+    "string": "#e8d9a0",
+    "number": "#ff7a59",
+    "function": "#ffcf6b",
+    "type": "#9ad1d4",
+    "comment": "#7a6a4a",
+    "text": "#f1e6cc",
+    "ident": "#f3cd97",
+    "member": "#ffcf6b",
+    "punct": "#8b8474"
+   },
+   "cursorline": "#15120c",
+   "ansi": [
+    "#0e0c08",
+    "#f7931a",
+    "#e8d9a0",
+    "#ff7a59",
+    "#ffcf6b",
+    "#9ad1d4",
+    "#f7931a",
+    "#f1e6cc",
+    "#7a6a4a",
+    "#f7931a",
+    "#e8d9a0",
+    "#ff7a59",
+    "#ffcf6b",
+    "#9ad1d4",
+    "#f7931a",
+    "#f1e6cc"
+   ],
+   "color1": "#f7931a"
+  },
+  {
+   "name": "Indigo",
+   "description": "Violet on deep indigo",
+   "light": false,
+   "bg": "#0d0b14",
+   "fg": "#e2dcf2",
+   "accent": "#a97bff",
+   "kinds": {
+    "keyword": "#a97bff",
+    "string": "#c7b8f0",
+    "number": "#ff9ecb",
+    "function": "#8fb2ff",
+    "type": "#7ad9d0",
+    "comment": "#665f80",
+    "text": "#e2dcf2",
+    "ident": "#d1bff6",
+    "member": "#8fb2ff",
+    "punct": "#827e8e"
+   },
+   "cursorline": "#14111e",
+   "ansi": [
+    "#0d0b14",
+    "#a97bff",
+    "#c7b8f0",
+    "#ff9ecb",
+    "#8fb2ff",
+    "#7ad9d0",
+    "#a97bff",
+    "#e2dcf2",
+    "#665f80",
+    "#a97bff",
+    "#c7b8f0",
+    "#ff9ecb",
+    "#8fb2ff",
+    "#7ad9d0",
+    "#a97bff",
+    "#e2dcf2"
+   ],
+   "color1": "#a97bff"
+  },
+  {
+   "name": "Crimson",
+   "description": "Warm terracotta and charcoal",
+   "light": false,
+   "bg": "#140a0a",
+   "fg": "#f4e3d0",
+   "accent": "#ff8f1f",
+   "kinds": {
+    "keyword": "#ff8f1f",
+    "string": "#e8c39e",
+    "number": "#ffd27a",
+    "function": "#7fd1c8",
+    "type": "#e08a96",
+    "comment": "#7a5a52",
+    "text": "#f4e3d0",
+    "ident": "#f7ca9b",
+    "member": "#7fd1c8",
+    "punct": "#8f8177"
+   },
+   "cursorline": "#1e0f0f",
+   "ansi": [
+    "#140a0a",
+    "#ff8f1f",
+    "#e8c39e",
+    "#ffd27a",
+    "#7fd1c8",
+    "#e08a96",
+    "#ff8f1f",
+    "#f4e3d0",
+    "#7a5a52",
+    "#ff8f1f",
+    "#e8c39e",
+    "#ffd27a",
+    "#7fd1c8",
+    "#e08a96",
+    "#ff8f1f",
+    "#f4e3d0"
+   ],
+   "color1": "#ff8f1f"
+  },
+  {
+   "name": "Slate",
+   "description": "Neutral graphite",
+   "light": false,
+   "bg": "#111214",
+   "fg": "#d6d8dc",
+   "accent": "#9aa5b1",
+   "kinds": {
+    "keyword": "#9ab0c4",
+    "string": "#b9c4b0",
+    "number": "#d3a37a",
+    "function": "#c4b8d6",
+    "type": "#a3c4c0",
+    "comment": "#666b73",
+    "text": "#d6d8dc",
+    "ident": "#c4ccd5",
+    "member": "#c4b8d6",
+    "punct": "#7d7f82"
+   },
+   "cursorline": "#1a1b1e",
+   "ansi": [
+    "#111214",
+    "#9ab0c4",
+    "#b9c4b0",
+    "#d3a37a",
+    "#c4b8d6",
+    "#a3c4c0",
+    "#9aa5b1",
+    "#d6d8dc",
+    "#666b73",
+    "#9ab0c4",
+    "#b9c4b0",
+    "#d3a37a",
+    "#c4b8d6",
+    "#a3c4c0",
+    "#9aa5b1",
+    "#d6d8dc"
+   ],
+   "color1": "#9ab0c4"
+  }
+ ],
+ "themeStats": {},
+ "themeThumbs": {
+  "blackmoney": "assets/themes/blackmoney.svg",
+  "paper": "assets/themes/paper.svg",
+  "sora": "assets/themes/sora.svg",
+  "circuit": "assets/themes/circuit.svg",
+  "amber": "assets/themes/amber.svg",
+  "indigo": "assets/themes/indigo.svg",
+  "crimson": "assets/themes/crimson.svg",
+  "slate": "assets/themes/slate.svg"
+ },
+ "work": [
+  {
+   "when": "06/2026 – 08/2026",
+   "title": "Software Developer Intern",
+   "org": "GoQii Technologies",
+   "where": "Mumbai",
+   "desc": "Building production healthcare software — real-time clinical transcription with SOAP-note and prescription generation, and a multi-tenant hospital management platform.",
+   "url": "https://goqii.com/in-en"
+  },
+  {
+   "when": "08/2023 – 05/2027",
+   "title": "B.Tech Computer Science",
+   "org": "Sitare University with SRMU",
+   "where": "Lucknow · 100% scholarship · GPA 7.94/10",
+   "desc": "Coursework in data structures & algorithms, machine learning, database management systems, web development and artificial intelligence. Sitare Foundation scholarship for academic excellence and potential in computer science (Aug 2024 – present)."
+  }
+ ],
+ "talks": [],
+ "links": [
+  {
+   "label": "Email",
+   "url": "mailto:ishantbhoyar59@gmail.com"
+  },
+  {
+   "label": "GitHub",
+   "url": "https://github.com/ISHANT57"
+  },
+  {
+   "label": "LinkedIn",
+   "url": "https://www.linkedin.com/in/ishant-bhoyar-555413214/"
+  },
+  {
+   "label": "LeetCode",
+   "url": "https://leetcode.com/u/Ishant_57/"
+  },
+  {
+   "label": "Instagram",
+   "url": "https://instagram.com/ishant_bhoyar"
+  }
+ ],
+ "more": [
+  "contest-arena",
+  "cps-mock-exam",
+  "github-profile-tracker",
+  "ai-resume-analyzer",
+  "zara-web-ide",
+  "leetcode-student-progress-tracker",
+  "aqi-website-analysis-platform"
+ ]
+}

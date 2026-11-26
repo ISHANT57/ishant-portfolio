@@ -1,0 +1,193 @@
+{
+  "identity": {
+    "name": "Ishant Bhoyar",
+    "barTitle": "ISHANT BHOYAR",
+    "terminalUser": "ishant",
+    "domain": "ishant-portfolio-sxef.onrender.com",
+    "tagline": "full stack, AI agents, RAG systems.",
+    "github": "ISHANT57",
+    "storagePrefix": "ishant-portfolio"
+  },
+  "about": {
+    "bio": "CS undergrad building scalable full-stack systems and AI-powered applications — autonomous agents, hybrid RAG platforms, and real-time clinical tools. Next.js, Python & production LLM systems.",
+    "extra": "Lucknow, India · Sitare University '27 · open to work"
+  },
+  "links": [
+    { "label": "Email", "url": "mailto:ishantbhoyar59@gmail.com" },
+    { "label": "GitHub", "url": "https://github.com/ISHANT57" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/ishant-bhoyar-555413214/" },
+    { "label": "LeetCode", "url": "https://leetcode.com/u/Ishant_57/" },
+    { "label": "Instagram", "url": "https://instagram.com/ishant_bhoyar" }
+  ],
+  "work": [
+    {
+      "when": "06/2026 – 08/2026",
+      "title": "Software Developer Intern",
+      "org": "GoQii Technologies",
+      "where": "Mumbai",
+      "desc": "Building production healthcare software — real-time clinical transcription with SOAP-note and prescription generation, and a multi-tenant hospital management platform.",
+      "url": "https://goqii.com/in-en"
+    },
+    {
+      "when": "08/2023 – 05/2027",
+      "title": "B.Tech Computer Science",
+      "org": "Sitare University with SRMU",
+      "where": "Lucknow · 100% scholarship · GPA 7.94/10",
+      "desc": "Coursework in data structures & algorithms, machine learning, database management systems, web development and artificial intelligence. Sitare Foundation scholarship for academic excellence and potential in computer science (Aug 2024 – present)."
+    }
+  ],
+  "projects": [
+    {
+      "name": "Alarsio",
+      "tag": "Construction ops · Next.js",
+      "desc": "Offline-first construction operations platform for small Indian contractors.",
+      "long": "Offline-first construction operations platform: supervisors record attendance, reports and materials on an Android app without signal; owners approve days and run wages on the web.",
+      "githubRepo": "alarsio-labs/alarsio-web",
+      "shots": ["shots/alarsio.webp"],
+      "stack": ["Next.js", "React Native", "Supabase", "PostgreSQL", "TypeScript", "SQLite"],
+      "url": "https://www.alarsio.com",
+      "links": [{ "label": "Source", "url": "https://github.com/alarsio-labs/alarsio-web" }]
+    },
+    {
+      "name": "AI-Powered Q&A for Sacred Texts",
+      "tag": "RAG · Python",
+      "desc": "AI Q&A system over sacred texts using semantic search and RAG.",
+      "long": "AI Q&A system handling multiple concurrent queries using semantic search and RAG. Engineered a high-dimensional search pipeline with Mistral embeddings and Qdrant vector database for high relevance.",
+      "githubRepo": "ISHANT57/Gitabot_NYD_2026",
+      "shots": ["shots/dharmabot.webp"],
+      "stack": ["Python", "RAG Pipeline", "Mistral", "Qdrant", "Flask", "NLP", "Pandas", "NumPy"],
+      "url": "https://gitabot-hl2n.onrender.com/",
+      "links": [{ "label": "Source", "url": "https://github.com/ISHANT57/Gitabot_NYD_2026" }]
+    },
+    {
+      "name": "Goqii Transcriber",
+      "tag": "Health tech · TypeScript",
+      "desc": "Real-time clinical consultation transcription for healthcare professionals.",
+      "long": "Clinical consultation transcription and analysis platform. Real-time audio transcription, SOAP note generation, medication logging, and ambient clinical intelligence for healthcare professionals.",
+      "githubRepo": "ISHANT57/Goqii-Transcriber-",
+      "shots": ["shots/goqii-transcriber.webp"],
+      "stack": ["TypeScript", "React", "Node.js", "Audio Processing", "AI/NLP", "Healthcare"],
+      "url": "https://goqii-transcriber-web.vercel.app/",
+      "links": [{ "label": "Source", "url": "https://github.com/ISHANT57/Goqii-Transcriber-" }]
+    },
+    {
+      "name": "CampusBrain",
+      "tag": "RAG · React",
+      "desc": "Educational RAG platform that answers questions about a college campus.",
+      "long": "Educational RAG platform providing instant answers to questions about college campuses, scholarships, and academic programs. Grounded in university documents with source citations.",
+      "githubRepo": "ISHANT57/CampusBrain",
+      "shots": ["shots/campus-brain.webp"],
+      "stack": ["React", "Node.js", "RAG Pipeline", "LLM", "Tailwind CSS", "NLP"],
+      "url": "https://campus-brain-inky.vercel.app/sitare",
+      "links": [{ "label": "Source", "url": "https://github.com/ISHANT57/CampusBrain" }]
+    },
+    {
+      "name": "CareNexus",
+      "tag": "Health tech · React",
+      "desc": "Multi-tenant healthcare platform for hospitals, clinics and patient care.",
+      "long": "Comprehensive healthcare platform for managing hospitals, clinics, and patient care. Features multi-tenant support, appointment scheduling, patient tracking, doctor/staff management, and analytics dashboards for healthcare providers.",
+      "githubRepo": "ISHANT57/CareNexus",
+      "shots": ["shots/carenexus.webp"],
+      "stack": ["React", "Node.js", "PostgreSQL", "Dashboard", "Healthcare", "Multi-tenant"],
+      "url": "https://carenexusweb-q5ijcqplh-ishant57s-projects.vercel.app/",
+      "links": [{ "label": "Source", "url": "https://github.com/ISHANT57/CareNexus" }]
+    },
+    {
+      "name": "CampusAgent",
+      "tag": "RAG · Python",
+      "desc": "Q&A agent for campus information retrieval with cited sources.",
+      "long": "Intelligent Q&A agent for campus information retrieval using RAG and semantic search. Answers student queries about admissions, academics, campus life, and more with cited sources.",
+      "githubRepo": "ISHANT57/CampusAgent",
+      "shots": ["shots/campus-agent.webp"],
+      "stack": ["Python", "RAG", "LLM", "Semantic Search", "Flask", "Vector DB"],
+      "url": "https://campus-agent-six.vercel.app/",
+      "links": [{ "label": "Source", "url": "https://github.com/ISHANT57/CampusAgent" }]
+    },
+    {
+      "name": "Contest Arena",
+      "tag": "Judge engine · Python",
+      "desc": "Self-hosted Codeforces-style programming contest platform.",
+      "long": "Self-hosted Codeforces-style contest platform: write Java or Python in the browser, submit against hidden tests, and follow a live leaderboard and host dashboard.",
+      "githubRepo": "",
+      "more": true,
+      "shots": ["shots/contest-arena.webp"],
+      "stack": ["Python", "Java", "JavaScript", "HTML/CSS", "Judge Engine"]
+    },
+    {
+      "name": "CPS Mock Exam",
+      "tag": "Practice labs · Python",
+      "desc": "Practice exams for Git, Docker, CI and database migrations.",
+      "long": "Practice exams for Git, Docker, CI and database migrations: 541 questions and 72 hands-on labs graded on real commands, plus timed exams and a live study-room leaderboard.",
+      "githubRepo": "",
+      "more": true,
+      "shots": ["shots/cps-mock-exam.webp"],
+      "stack": ["Python", "JavaScript", "Git", "Docker", "PostgreSQL"]
+    },
+    {
+      "name": "GitHub Profile Tracker",
+      "tag": "Analytics · React",
+      "desc": "Dashboard visualising GitHub profile stats and activity.",
+      "long": "Developer analytics dashboard visualising GitHub profile stats — repositories, contributions, top languages, and activity trends — powered by the GitHub REST API.",
+      "githubRepo": "ISHANT57/Git-Tracker-",
+      "more": true,
+      "shots": ["shots/git-tracker.webp"],
+      "stack": ["React", "TypeScript", "GitHub API", "Chart.js", "Tailwind CSS"],
+      "url": "https://sitare-github-tracker.onrender.com",
+      "links": [{ "label": "Source", "url": "https://github.com/ISHANT57/Git-Tracker-" }]
+    },
+    {
+      "name": "AI Resume Analyzer",
+      "tag": "NLP · TypeScript",
+      "desc": "Scores resumes against job descriptions and highlights skill gaps.",
+      "long": "AI-powered resume analysis platform that scores resumes against job descriptions, highlights skill gaps, and gives actionable improvement suggestions using NLP.",
+      "githubRepo": "ISHANT57/Resume-Analyzer",
+      "more": true,
+      "shots": ["shots/resume-analyzer.webp"],
+      "stack": ["TypeScript", "React", "Node.js", "AI/NLP", "Tailwind CSS"],
+      "url": "https://resume-ai-frontend-8f88.onrender.com",
+      "links": [{ "label": "Source", "url": "https://github.com/ISHANT57/Resume-Analyzer" }]
+    },
+    {
+      "name": "ZARA Web IDE",
+      "tag": "Language tooling · TypeScript",
+      "desc": "Browser-based IDE for the ZARA scripting language.",
+      "long": "Browser-based IDE for the ZARA scripting language with syntax highlighting, real-time code execution, and an interactive output console — built in TypeScript.",
+      "githubRepo": "ISHANT57/Zara-Interpreter-IDE",
+      "more": true,
+      "shots": ["shots/zara-ide.webp"],
+      "stack": ["TypeScript", "React", "Code Editor", "ZARA", "Vite"],
+      "url": "https://zara-interpreter-ide-zbaf.onrender.com/",
+      "links": [{ "label": "Source", "url": "https://github.com/ISHANT57/Zara-Interpreter-IDE" }]
+    },
+    {
+      "name": "LeetCode Student Progress Tracker",
+      "tag": "Full stack · React",
+      "desc": "Tracks 100+ students' LeetCode progress with live analytics.",
+      "long": "Full-stack web app tracking 100+ students with real-time performance analytics, interactive dashboards with heatmaps and charts, powered by GraphQL APIs.",
+      "githubRepo": "ISHANT57/LEETCODE-TRACKER",
+      "more": true,
+      "shots": ["shots/leetcode-tracker.webp"],
+      "stack": ["React.js", "Node.js", "PostgreSQL", "Chart.js", "Tailwind CSS", "GraphQL"],
+      "url": "https://leetcode-tracking-system-phi.vercel.app/",
+      "links": [{ "label": "Source", "url": "https://github.com/ISHANT57/LEETCODE-TRACKER" }]
+    },
+    {
+      "name": "AQI Website Analysis Platform",
+      "tag": "Data viz · Python",
+      "desc": "Real-time air-quality monitoring with historical trend analysis.",
+      "long": "Real-time AQI monitoring platform with historical trend analysis using interactive maps and charts. Enables comparative analysis across cities with dynamic health insights.",
+      "githubRepo": "ISHANT57/AQI-WEBSITE-ANALYSIS",
+      "more": true,
+      "shots": ["shots/aqi.webp"],
+      "stack": ["JavaScript", "Flask", "HTML/CSS", "Chart.js", "Python", "Pandas"],
+      "url": "https://aqi-website-analysis-1.onrender.com/",
+      "links": [{ "label": "Source", "url": "https://github.com/ISHANT57/AQI-WEBSITE-ANALYSIS" }]
+    }
+  ],
+  "talks": [],
+  "wallRepos": [],
+  "siteStack": [
+    { "name": "Vanilla JS", "via": "zero-build frontend" },
+    { "name": "Canvas 2D", "via": "intro + contribution ink" }
+  ]
+}
